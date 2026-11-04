@@ -10,6 +10,9 @@ static void error(const char* message)
 	exit(-1);
 }
 
+//required for compiling some extern "C" -> SDL -> system math headers
+#include <math.h>
+
 extern "C"
 {
 	#include "surface.h"
